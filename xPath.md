@@ -19,7 +19,7 @@ Thats it you have your XPath of that element now.
 |//a[@href='google.com']|`<a href="google.com"></a>`|
 |//button[@id='1']|`<button id="1"></a>`|
 |//button[contains(@class,'me')]|`<button class='me'>click me<button>`|
-|//button[contains(text(),'click me')]|`<button class='me'>click me<button>`|
+|//button[contains(text(),'me')]|`<button class='me'>click me<button>`|
 |//button[@class<'3']|`<button class="1"></button><button class="2"></button>`|
 |//*[@custom-id='1']|`<button custom-id="1"></button><a custom-id="1"></a>`|
 
