@@ -1,5 +1,3 @@
-# Auto Click (1.2.1)
-
 ## Whats new
 * Added initial Wait time.
 ### Initial Wait Time
