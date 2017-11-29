@@ -1,0 +1,1 @@
+> Time taken before extension starts its first click. Basically when your webpage is taking more time to load you can add initial waiting time for extension to start executing.
