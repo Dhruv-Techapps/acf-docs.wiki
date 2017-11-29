@@ -2,7 +2,10 @@ Welcome to the auto-click wiki!
 
 ## Whats new
 * Added initial Wait time.
-### Initial Wait Time
+* [xPath](xPath)
+* [url](URL)
+
+## Initial Wait Time
 > Initial wait time is time taken by Auto Click extension to start its first click.
 
 ## Things to Come
@@ -11,5 +14,3 @@ Welcome to the auto-click wiki!
 * execute in sequence/order
 
 
-* [xPath](xPath)
-* [url](URL)
