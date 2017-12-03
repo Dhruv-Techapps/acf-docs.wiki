@@ -9,4 +9,4 @@ This is target url on which [Auto Click](auto-click) extension will execute all 
 * `https://.*.github.io/`
 * `.*://.*.github.io/`
 
-[Start Time](start-time)
+[Start Time](Start-Time)
