@@ -1,4 +1,4 @@
-Init Wait stands for Initial Wait. Initial Wait to start extension or start particular action. Waiting time is provided in secs where 1 sec represent to 1 sec. It can be used were extension starts but it require few secs for page to load fully.
+Init Wait stands for Initial Wait. Initial Wait to start particular batch/action. Waiting time is provided in secs where 1 sec represent to 1 sec. It can be used were extension starts but it require few secs for page to load fully.
 
 ### Pattern
 * `1`
