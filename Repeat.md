@@ -1,1 +1,1 @@
-If you want specific configuration or action to repeat more than once you can provide repeat value for same in this field. If you want to repeat at specific time provide [Interval](Interval) as well. Its numeric field.
+If you want specific batch/action to repeat more than once you can provide repeat value for same in this field. If you want to repeat at specific time provide [Interval](Interval) as well. Its numeric field.
