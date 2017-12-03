@@ -5,12 +5,13 @@
 * [STOP Value](STOP-Value)
 
 ### BATCH
+* [Init Wait](Init-Wait)
 * [Repeat](Repeat)
-* [rInterval](rInterval)
+* [Repeat Interval](Repeat-Interval)
 
 ### ACTION
 * [Init Wait](Init-Wait)
 * [xPath](xPath)
 * [value](value)
 * [Repeat](Repeat)
-* [rInterval](rInterval)
+* [Repeat Interval](Repeat-Interval)
