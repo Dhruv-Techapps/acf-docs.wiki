@@ -1,16 +1,12 @@
 Welcome to the auto-click wiki!
 
 ## Whats new
-* Added initial Wait time.
-* [xPath](xPath)
-* [url](URL)
+* Run actions in sequence.
+* Create Batch to run at specific interval and time.
+* Not just click now you can even fill fields.
 
-## Initial Wait Time
-> Initial wait time is time taken by Auto Click extension to start its first click.
-
-## Things to Come
-* Select dropdown value
-* Fill input value
-* execute in sequence/order
-
+## Check Out
+* [How to create Config](Config)
+* [How to create Batch](Batch)
+* [How to create Action](Action)
 
