@@ -1,0 +1,1 @@
+Action is combination of [Init Wait](Init-Wait) | [xPath](xPath) | [value](value) | [Repeat](Repeat) | [Repeat Interval](Repeat Interval). And all actions are executed in sequence. a bunch of action can be grouped into Batch and even batch can be repeated.
