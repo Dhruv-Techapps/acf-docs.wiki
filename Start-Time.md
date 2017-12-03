@@ -8,4 +8,4 @@ This is start time of extension. If you want extension to start working on parti
 * `15:15:15` at after 03:15 PM and 15 seconds
 * Or leave the field blank to start immediately
 
-[STOP xPath](STOP xPath) | [STOP value](STOP value)
+[STOP xPath](STOP-xPath) | [STOP value](STOP-value)
