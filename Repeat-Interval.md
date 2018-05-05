@@ -7,6 +7,6 @@ If you want specific configuration or action to repeat for more than one time. Y
 * `1.5`
 * `0.5`
 * `2`
-* `1-4` (Random value between provided Range)
+* `1e4` (Random value between provided Range 1 or 2 or 3 or 4 will be used)
 * empty | blank
 
