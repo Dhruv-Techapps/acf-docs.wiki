@@ -1,8 +1,6 @@
 ### CONFIG
 * [URL](URL)
 * [Start Time](Start-Time)
-* [STOP xPath](STOP-xPath)
-* [STOP Value](STOP-Value)
 
 ### BATCH
 * [Init Wait](Init-Wait)
