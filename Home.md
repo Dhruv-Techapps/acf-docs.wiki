@@ -1,8 +1,33 @@
 Welcome to the Auto Click / Auto Fill wiki!
 
-Auto Extension is divided into four major parts
+You can click any button or fill any field in web page. Best part of this extension is you can configure yourself as per your need. It has both simple and pro version with it. It can check even iframe's for element and work on it. You can mail me on [dhruv.techapps@gmail.com](mailto:dhruv.techapps@gmail.com) for more features.
+
+Auto Extension is divided into five major parts
 * [Configuration](Config)
    * [URL](URL)
+   * [Enable](Enable)
+   * [Refresh](Config_Refresh)
 * [Batch](Batch)
+   * [Start Time](Start_Time)
+   * [Init Wait](Init_Wait)
+   * [Repeat](Repeat)
+   * [Repeat Interval](Repeat_Interval)
 * [Action](Action)
+   * [Init Wait](Init_Wait)
+   * [xPath](xPath)
+   * [Value](Value)
+   * [Repeat](Repeat)
+   * [Repeat Interval](Repeat_Interval)
+* [Addon](Addon)
+   * [xPath](xPath)
+   * [Condition](Condition)
+   * [Value](Value)
 * [Settings](Settings)
+   * [Check iFrame](Check_iFrame)
+   * [Extension Load](Extension_Load)
+   * [Retry](Retry)
+   * [Retry Interval](Retry_Interval)
+   * [Retry Option](Retry_Option)
+   * [Show Notification](Show_Notification)
+   * [Export](Export)
+   * [Import](Import)
