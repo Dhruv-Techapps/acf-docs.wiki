@@ -1,1 +1,0 @@
-Batch is combination of Action which can be Repeated with Interval
