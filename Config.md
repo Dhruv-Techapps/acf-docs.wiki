@@ -1,1 +1,0 @@
-This is very first step where you can create configuration to run batch / action on specific URL. While Installing extension it will come with few sample configuration you can go through them and understand its working on our test site.
